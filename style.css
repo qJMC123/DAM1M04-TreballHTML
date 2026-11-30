@@ -1,5 +1,48 @@
 /* aqui las cabeceras de las paginas */
+header {
+    background-color: black;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
 
+.logo img {
+    width: 150px;
+    height: 150px;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav .activo {
+    color: gold;
+    border-bottom: 2px solid gold;
+    padding-bottom: 10px;
+}
+
+nav a:hover {
+    color: gold;
+}
 /* aqui la navegacion entre paginas*/
 
 /* aqui los footers de las paginas */
