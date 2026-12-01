@@ -47,7 +47,45 @@ nav a:hover {
 /* aqui la navegacion entre paginas*/
 
 /* aqui los footers de las paginas */
+footer {
+    background-color: black;
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
 
+/* Enlaces de las redes sociales */
+.redes {
+    display: flex;
+    gap: 25px;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.redes img {
+    width: 100px;
+    height: 100px;
+}
+/* Efecto al pasar el ratón */
+.redes a:hover {
+    color: gold;
+}
+
+/* Copyright */
+.copyright {
+    font-size: 14px;
+}
 /* aqui el estilo de las paginas */
 
 /* aqui las configuraciones de las imagenes */
@@ -77,6 +115,15 @@ nav a:hover {
         flex-direction: column;
         gap: 20px;
     }
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
 
+    .redes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 }
 /* */
