@@ -20,18 +20,21 @@ header {
 
 .logo h1 {
     color: white;
-    font-size: 25px;
+    font-size: 50px;
 }
 
+.paginas {
+    font-size: 50;
+}
 nav {
     display: flex;
     gap: 30px;
 }
 
-nav a {
-    color: white;
+.nav a {
+    color: gold;
     text-decoration: none;
-    font-size: 17px;
+    font-size: 41px;
 }
 
 nav .activo {
@@ -41,7 +44,7 @@ nav .activo {
 }
 
 nav a:hover {
-    color: gold;
+    color: rgb(241, 241, 238);
 }
 
 /* aqui la navegacion entre paginas*/
@@ -61,7 +64,7 @@ gap: 30px;
 nav a {
 color: white;
 text-decoration: none;
-font-size: 17px;
+font-size: 35px;
 }
 
 /* PAGINA ACTIVA */
@@ -73,7 +76,7 @@ padding-bottom: 10px;
 
 /* EFECTO AL PASAR EL RATON */
 nav a:hover {
-color: gold;
+color: white;
 }
 
 /* aqui los footers de las paginas */
@@ -101,7 +104,7 @@ body {
 .redes a {
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 30px;
 }
 .redes img {
     width: 100px;
@@ -182,4 +185,25 @@ body {
         max-height: 300px;
     }
 }
-/* */
+
+/* fondo de las paginas su body */
+body {
+    /*background-color: color-mix(in srgb, rgb(243, 210, 119) 70%, rgb(230, 230, 218) 30%);*/
+    background: linear-gradient(rgb(236, 223, 149), rgb(238, 160, 16));
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* tipogrfia de googlefonts */
+body {
+    font-family: "Honk", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+        "MORF" 15,
+        "SHLN" 50;
+}
+
+
