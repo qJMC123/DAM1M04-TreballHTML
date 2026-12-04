@@ -45,6 +45,36 @@ nav a:hover {
 }
 
 /* aqui la navegacion entre paginas*/
+#menu {
+display: none;
+}
+
+.boton-menu {
+display: none;
+}
+
+nav {
+display: flex;
+gap: 30px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-size: 17px;
+}
+
+/* PAGINA ACTIVA */
+nav .activo {
+color: gold;
+border-bottom: 2px solid gold;
+padding-bottom: 10px;
+}
+
+/* EFECTO AL PASAR EL RATON */
+nav a:hover {
+color: gold;
+}
 
 /* aqui los footers de las paginas */
 footer {
@@ -86,6 +116,9 @@ body {
 .copyright {
     font-size: 14px;
 }
+.copyright p {
+    font-size: 30px;
+}
 /* aqui el estilo de las paginas */
 
 /* aqui las configuraciones de las imagenes */
@@ -124,6 +157,29 @@ body {
     .redes {
         flex-wrap: wrap;
         justify-content: center;
+    }
+
+/* BOTON DEL MENU */
+    .boton-menu {
+        display: block;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+}
+
+/* MENU DESPLEGABLE */
+    nav {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s;
+    }
+
+/* ABRIR MENU */
+    #menu:checked ~ nav {
+        max-height: 300px;
     }
 }
 /* */
