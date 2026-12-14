@@ -120,7 +120,103 @@ body {
     font-size: 30px;
 }
 /* aqui el estilo de las paginas */
+/* Colores y tipografia */
 
+body {
+    background-color: #111111;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Titulos */
+.titulo-musica {
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+/* Subrayado de los titulos */
+
+h2 {
+    border-bottom: 3px solid #EC05D9;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Botones */
+
+.boton {
+    background: linear-gradient(100deg, #1FF303, #EC05D9);
+    color: #111111;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Animacion del boton */
+
+.boton:hover {
+    transform: scale(1.05);
+    color: #FFFFFF;
+}
+
+/* Tarjetas */
+
+.tarjeta {
+    background-color: #1E1E1E;
+    border: 1px solid #333333;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Animacion de las tarjetas */
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: #EC05D9;
+}
+
+/* Imagenes de las tarjetas */
+
+.tarjeta img {
+    width: 20%;
+    border-radius: 10px;
+}
+
+/* Texto de las tarjetas */
+
+.tarjeta p {
+    color: #CCCCCC;
+}
+
+/* Detalles dorados */
+
+.dorado {
+    color: #D4AF37;
+}
+
+/* Adaptacion para movil */
+
+@media (max-width: 600px) {
+
+    .tarjeta {
+        padding: 15px;
+    }
+
+    .boton {
+        padding: 10px 20px;
+    }
+
+}
+```
 /* aqui las configuraciones de las imagenes */
 
 /* interactividad y animaciones */
