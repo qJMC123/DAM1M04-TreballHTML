@@ -120,7 +120,6 @@ body {
     font-size: 30px;
 }
 /* aqui para la pagina index*/
-/* HERO */
 .hero {
     background-color: #101010;
     color: white;
@@ -370,6 +369,133 @@ h2 {
 .dorado {
     color: #D4AF37;
 }
+
+
+/* aqui para la pagina MUSICA*/
+.musica {
+padding: 50px 8%;
+text-align: center;
+color: white;
+}
+
+.musica h1 {
+font-size: 40px;
+color: #d4af37;
+margin-bottom: 20px;
+}
+
+.texto-musica {
+color: #cccccc;
+margin-bottom: 40px;
+}
+
+/* PESTAÑAS */
+
+.musica input[type="radio"] {
+display: none;
+}
+
+.pestanas {
+margin-bottom: 40px;
+}
+
+.pestanas label {
+display: inline-block;
+padding: 10px 25px;
+cursor: pointer;
+color: white;
+border-bottom: 2px solid #ece6e6;
+}
+
+.pestanas label:hover {
+color: #ebe9e5;
+}
+
+#albumes:checked ~ .pestanas label[for="albumes"],
+#sencillos:checked ~ .pestanas label[for="sencillos"] {
+color: #173eee;
+border-bottom: 2px solid #d4af37;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 30px;
+}
+
+.album {
+width: 230px;
+background-color: #1a1a1a;
+padding: 15px;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.album:hover {
+transform: translateY(-10px);
+}
+
+.album img {
+width: 100%;
+height: 230px;
+object-fit: cover;
+border-radius: 8px;
+}
+
+.album h2 {
+margin-top: 15px;
+font-size: 22px;
+}
+
+.album p {
+color: #cccccc;
+font-size: 14px;
+line-height: 1.5;
+}
+
+.album .anio {
+color: #d4af37;
+}
+
+/* PESTAÑAS SIN JAVASCRIPT */
+
+.sencillos {
+display: none;
+}
+
+#sencillos:checked ~ .albumes {
+display: none;
+}
+
+#sencillos:checked ~ .sencillos {
+display: block;
+}
+
+/* REPRODUCTOR */
+
+.reproductor {
+margin-top: 80px;
+}
+
+.reproductor h2 {
+color: #d4af37;
+font-size: 28px;
+}
+
+.reproductor p {
+color: #cccccc;
+margin: 20px;
+}
+
+.reproductor audio {
+width: 300px;
+max-width: 100%;
+}
+
+
 
 /* Adaptacion para movil */
 
